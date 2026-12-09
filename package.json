@@ -25,6 +25,7 @@
 		"vite": "^8.3.8"
 	},
 	"dependencies": {
+		"@sveltejs/adapter-static": "^4.0.1",
 		"@typst-wasm/vite-plugin-typst": "^1.0.0",
 		"typst-wasm": "^1.0.0"
 	}
