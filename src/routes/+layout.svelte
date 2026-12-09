@@ -11,11 +11,11 @@
 </svelte:head>
 <header>
 	<nav aria-label="Main navigation">
-		<a href="/" class="logo" aria-label="Home">Great Conversations</a>
+		<a href="./" class="logo" aria-label="Home">Great Conversations</a>
 
 		<ul class="navLinks">
-			<li><a href="/about">About</a></li>
-			<li><a href="/writing">Writing</a></li>
+			<li><a href="./about">About</a></li>
+			<li><a href="./writing">Writing</a></li>
 		</ul>
 	</nav>
 </header>
