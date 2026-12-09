@@ -4,6 +4,7 @@
 	import "#lib/global.css";
 
 	import { resolve } from "$app/paths";
+	import Logo from "#lib/components/Logo.svelte";
 
 	let { children }: LayoutProps = $props();
 </script>
@@ -13,19 +14,15 @@
 </svelte:head>
 <header>
 	<nav aria-label="Main navigation">
-		<a href={resolve("/")} class="logo" aria-label="Home">Great Conversations</a
-		>
+		<a href={resolve("/")} class="logo" aria-label="Home"><Logo /></a>
 
 		<ul class="navLinks">
-			<li><a href={resolve("/about")}>About</a></li>
 			<li><a href={resolve("/writing")}>Writing</a></li>
 		</ul>
 	</nav>
 </header>
 <main>
-	<div class="content">
-		{@render children()}
-	</div>
+	{@render children()}
 </main>
 
 <style>
@@ -36,12 +33,20 @@
 		padding: var(--pad);
 		margin: auto;
 	}
+	header nav li {
+		margin: 0;
+	}
 	.navLinks {
 		display: flex;
-		gap: var(--pad);
+		gap: var(--pad-big);
 		list-style: none;
-		margin: 0;
-		padding: 0 var(--pad-small);
 		align-items: center;
+
+		margin: 0;
+	}
+	main {
+		margin: auto;
+		max-width: var(--content-width);
+		padding: var(--pad-big);
 	}
 </style>

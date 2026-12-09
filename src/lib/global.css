@@ -1,3 +1,7 @@
+body {
+  margin: 0;
+}
+
 :root {
   --font: -apple-system, BlinkMacSystemFont,
     "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji",
@@ -8,4 +12,81 @@
   --pad-small: 4px;
   --pad: 8px;
   --pad-big: 16px;
+  --margin: 0.8em;
+  --content-width: 40rem;
+
+  --font-size: 1.125rem;
+  /* background: #161616; */
+  /* color: #FFFEF9; */
+}
+
+/* headings */
+h1 {
+  font-size: 2em;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+h3 {
+  font-size: 1.17em;
+}
+
+h4 {
+  font-size: 1em;
+}
+
+h5 {
+  font-size: 0.83em;
+}
+
+h6 {
+  font-size: 0.67;
+}
+
+/* paragraph spacing */
+ul,
+ol,
+p,
+li,
+blockquote {
+  margin: 0;
+  line-height: 1.8;
+  margin-top: var(--margin);
+  margin-bottom: var(--margin);
+}
+
+:is(ul, ol) :is(ul, ol) {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding-left: 1.5em;
+}
+
+/* ordered list */
+ol {
+  list-style-type: decimal;
+}
+
+ol ol {
+  list-style-type: lower-alpha;
+}
+
+ol ol ol {
+  list-style-type: lower-roman;
+}
+
+ol ol ol ol {
+  list-style-type: upper-alpha;
+}
+
+ol ol ol ol ol {
+  list-style-type: upper-roman;
+}
+
+ol ol ol ol ol ol {
+  list-style-type: decimal;
 }

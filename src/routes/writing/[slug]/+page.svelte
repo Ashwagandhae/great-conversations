@@ -3,6 +3,7 @@
 </script>
 
 <h1>{data.title}</h1>
+<p>{data.author}</p>
 <article>
   {@html data.html}
 </article>
