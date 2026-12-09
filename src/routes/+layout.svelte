@@ -3,6 +3,8 @@
 	import type { LayoutProps } from "./$types";
 	import "#lib/global.css";
 
+	import { resolve } from "$app/paths";
+
 	let { children }: LayoutProps = $props();
 </script>
 
@@ -11,11 +13,12 @@
 </svelte:head>
 <header>
 	<nav aria-label="Main navigation">
-		<a href="./" class="logo" aria-label="Home">Great Conversations</a>
+		<a href={resolve("/")} class="logo" aria-label="Home">Great Conversations</a
+		>
 
 		<ul class="navLinks">
-			<li><a href="./about">About</a></li>
-			<li><a href="./writing">Writing</a></li>
+			<li><a href={resolve("/about")}>About</a></li>
+			<li><a href={resolve("/writing")}>Writing</a></li>
 		</ul>
 	</nav>
 </header>
