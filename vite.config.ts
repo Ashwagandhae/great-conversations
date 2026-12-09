@@ -21,7 +21,7 @@ export default defineConfig(({ command }) => ({
 			adapter: adapter(),
 			paths: {
 				// only for a project site (username.github.io/repo-name):
-				base: command === "build" ? "/repo-name" : "",
+				base: command === "build" ? "/great-conversations" : "",
 			},
 		}),
 	],
