@@ -20,7 +20,6 @@ export default defineConfig(({ command }) => ({
 			// See https://svelte.dev/docs/kit/adapters for more information about adapters.
 			adapter: adapter(),
 			paths: {
-				// only for a project site (username.github.io/repo-name):
 				base: command === "build" ? "/great-conversations" : "",
 			},
 		}),
