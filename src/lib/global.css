@@ -1,0 +1,11 @@
+:root {
+  --font: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol";
+  font-family: var(--font);
+  font-size: var(--font-size);
+  --radius: 8px;
+  --pad-small: 4px;
+  --pad: 8px;
+  --pad-big: 16px;
+}
