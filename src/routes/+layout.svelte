@@ -1,5 +1,4 @@
 <script lang="ts">
-	import favicon from "#lib/assets/favicon.svg";
 	import type { LayoutProps } from "./$types";
 	import "#lib/global.css";
 
@@ -9,9 +8,7 @@
 	let { children }: LayoutProps = $props();
 </script>
 
-<svelte:head>
-	<link rel="icon" href={favicon} />
-</svelte:head>
+<svelte:head></svelte:head>
 <header>
 	<nav aria-label="Main navigation">
 		<a href={resolve("/")} class="logo" aria-label="Home"><Logo /></a>

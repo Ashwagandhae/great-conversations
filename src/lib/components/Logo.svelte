@@ -1,19 +1,17 @@
+<script lang="ts">
+  import logoBack from "#lib/assets/logo-back.png";
+  import logoWheel from "#lib/assets/logo-wheel.png";
+  import logoText from "#lib/assets/logo-text.png";
+</script>
+
 <div class="logo">
-  <enhanced:img
-    class="logo-part logo-back"
-    src="../../assets/logo-back.png"
-    alt="An alt text"
-  />
+  <enhanced:img class="logo-part logo-back" src={logoBack} alt="An alt text" />
   <enhanced:img
     class="logo-part logo-wheel"
-    src="../../assets/logo-wheel.png"
+    src={logoWheel}
     alt="An alt text"
   />
-  <enhanced:img
-    class="logo-part logo-text"
-    src="../../assets/logo-text.png"
-    alt="An alt text"
-  />
+  <enhanced:img class="logo-part logo-text" src={logoText} alt="An alt text" />
 </div>
 
 <style>
